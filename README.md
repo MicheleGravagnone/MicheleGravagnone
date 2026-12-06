@@ -18,7 +18,7 @@ I'm a backend engineer and MSc student in Computer Science and Information Techn
 
 - **Latest:** built the backend of [Vero](https://github.com/MicheleGravagnone/vero-autonomous-cfo), an autonomous CFO for small businesses, at Collabothon 2026 (Commerzbank × Red Hat challenge), running on Red Hat OpenShift AI
 - **Building:** the backend for a wildlife monitoring system that collects detections from ESP32 camera and PIR sensors in parks around Łódź
-- **Learning:** cloud infrastructure and distributed systems
+- **Learning:** cloud infrastructure and distributed systems. Completed AWS Cloud Quest: Cloud Practitioner and AWS Knowledge: Cloud Essentials (training badges), now preparing for the AWS Solutions Architect - Associate exam
 - **Studying:** MSc in Computer Science and Information Technology, Łódź University of Technology
 
 ### Featured projects
